@@ -1,44 +1,55 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baruch Dámazo | Backend Java Developer</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
   <link rel="stylesheet" type="text/css" href="css/style.css">
-  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" rel="stylesheet">
-  <title>Barubdg</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 </head>
 <body>
   <header>
     <div class="logo">
-      <a href="index.html" class="active" >BaruchDG</a>
+      <a href="index.html" class="active">Baruch<span>DG</span></a>
     </div>
-    <button class="abrir-menu" id="abrir"><i class="bi bi-list"></i></button>
+    <button class="abrir-menu" id="abrir" aria-label="Abrir menú"><i class="bi bi-list"></i></button>
     <nav class="nav" id="nav">
-      <button id="cerrar" class="cerrar-menu"><i class="bi bi-x"></i></button>
+      <button id="cerrar" class="cerrar-menu" aria-label="Cerrar menú"><i class="bi bi-x"></i></button>
       <ul class="nav-list">
         <li><a class="active" href="index.html">Inicio</a></li>
         <li><a href="sobre_mi.html">Sobre mí</a></li>
-        <li><a href="proyectos.html">Proyectos</a></li>
-        <li><a href="formacion.html">Formación Complementaria</a></li>
+        <li><a href="proyectos.html">Proyectos Backend</a></li>
+        <li><a href="formacion.html">Formación</a></li>
         <li><a href="contacto.html">Contacto</a></li>
       </ul>
     </nav>
   </header>
-  <div class="container">
+
+  <main class="container hero-container">
     <div class="info">
+      <span class="badge-role"><i class="bi bi-terminal"></i> Junior Backend Java Developer</span>
       <h1>¡Hola!</h1>
       <h2>Soy Baruch</h2>
-      <p>
-        <span>Estudiante de Ingeniería de Software apasionado por la ciencia de datos.</span>
-        <span>Mi enfoque se centra en analizar datos y desarrollar soluciones basadas</span>
-        <span>en información precisa.</span>
+      <p class="hero-desc">
+        Ingeniero de Software enfocado en el desarrollo de APIs RESTful robustas y escalables con <b>Java 21</b>, <b>Spring Boot</b>, <b>Spring Security (JWT)</b> y <b>PostgreSQL</b>. Combino arquitectura limpia y control transaccional con una sólida base analítica y manejo de datos.
       </p>
-      <a class="btn" href="sobre_mi.html">Sobre mí</a>
-  </div>
-  <div class="image">
-    <img align="right" src="img/profile.png" alt="Imagen de Baruch">
-  </div> 
-</div>
-<script src="js/nav.js" type="text/javascript"></script>
+      <div class="tech-pills">
+        <span>Java 21</span>
+        <span>Spring Boot 3</span>
+        <span>Spring Data JPA</span>
+        <span>Spring Security / JWT</span>
+        <span>PostgreSQL</span>
+        <span>Docker</span>
+        <span>JUnit 5 & Mockito</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn" href="proyectos.html"><i class="bi bi-code-slash"></i> Ver Proyectos Backend</a>
+        <a class="btn btn-outline" href="sobre_mi.html">Sobre mí</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/nav.js" type="text/javascript"></script>
 </body>
 </html>
